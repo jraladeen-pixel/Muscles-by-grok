@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a73e8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Muscle Map" />
+  <meta name="description" content="Interactive front & back muscle map. Tap any muscle to see its name." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png" />
+  <title>Muscle Map</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Muscle Map</h1>
+    <p>Tap a highlighted area to identify the muscle</p>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-view="front">Front</button>
+    <button class="tab" data-view="back">Back</button>
+  </div>
+
+  <main class="viewer">
+    <div class="image-container active" data-view="front">
+      <img src="images/front.jpg" alt="Front body muscle map" draggable="false" />
+    </div>
+    <div class="image-container" data-view="back">
+      <img src="images/back.jpg" alt="Back body muscle map" draggable="false" />
+    </div>
+  </main>
+
+  <div class="hint">
+    <strong>Tip:</strong> Switch tabs · Tap blue regions · Add to Home Screen for full app feel
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <div id="install-banner" class="install-banner">
+    <span>Install Muscle Map for quick access</span>
+    <button id="install-btn">Install</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
